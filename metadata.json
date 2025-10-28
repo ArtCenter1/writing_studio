@@ -1,0 +1,5 @@
+{
+  "name": "Creative Writing Studio",
+  "description": "A SaaS web app that leverages AI writing agents to assist authors in creating, refining, and managing their story projects. Interact with agents via a conversational UI, edit scenes, and automatically generate story assets.",
+  "requestFramePermissions": []
+}
